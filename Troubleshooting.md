@@ -7,5 +7,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed aliquet libero quis
 
 ![Troubleshooting Screenshot](placeholder_for_screenshot.png)
 
-[Previous: Stopping and Removing the Docker Container](Stopping-and-Removing-the-Docker-Container) | [Next: Conclusion](Conclusion)
+[Previous: Stopping and Removing the Docker Container](Stopping‐and‐Removing‐the‐Docker‐Container) | [Next: Conclusion](Conclusion)
     
