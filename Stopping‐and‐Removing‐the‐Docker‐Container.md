@@ -11,4 +11,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris venenatis urna n
 
 ![Stopping Docker Container Screenshot](placeholder_for_screenshot.png)
 
-[Previous: Verifying the Output](Verifying-the-Output) | [Next: Troubleshooting](Troubleshooting)
+[Previous: Verifying the Output](Verifying‐the‐Output) | [Next: Troubleshooting](Troubleshooting)
