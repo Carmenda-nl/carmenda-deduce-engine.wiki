@@ -5,5 +5,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ut dignissim nisl
 
 ![Docker Installation Screenshot](placeholder_for_screenshot.png)
 
-[Previous: Introduction](Introduction) | [Next: Pulling the Docker Image](Pulling-the-Docker-Image)
+[Previous: Introduction](Introduction) | [Next: Pulling the Docker Image](Pulling‐the‐Docker‐Image)
     
