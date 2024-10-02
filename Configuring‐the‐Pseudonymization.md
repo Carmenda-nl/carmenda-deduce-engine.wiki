@@ -10,4 +10,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin suscipit neque a 
 
 ![Configuration Screenshot](placeholder_for_screenshot.png)
  
-[Previous: Running the Docker Container](Running‐the‐Docker‐Container) | [Next: Processing the Data](Processing-the-Data)
+[Previous: Running the Docker Container](Running‐the‐Docker‐Container) | [Next: Processing the Data](Processing‐the‐Data)
