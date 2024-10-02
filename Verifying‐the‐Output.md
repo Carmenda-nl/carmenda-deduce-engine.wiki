@@ -7,4 +7,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a ex et lectus ma
 
 ![Output Verification Screenshot](placeholder_for_screenshot.png)
 
-[Previous: Processing the Data](Processing-the-Data) | [Next: Stopping and Removing the Docker Container](Stopping‐and‐Removing‐the‐Docker‐Container)
+[Previous: Processing the Data](Processing‐the‐Data) | [Next: Stopping and Removing the Docker Container](Stopping‐and‐Removing‐the‐Docker‐Container)
