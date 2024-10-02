@@ -9,4 +9,5 @@ Explanation of configuration options and environment variables:
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin suscipit neque a arcu gravida, id malesuada arcu accumsan.
 
 ![Configuration Screenshot](placeholder_for_screenshot.png)
-    
+ 
+[Previous: Running the Docker Container](Running-the-Docker-Container) | [Next: Processing the Data](Processing-the-Data)
