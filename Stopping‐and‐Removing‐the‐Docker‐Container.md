@@ -10,4 +10,5 @@ docker rm pseudonymize-container
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris venenatis urna nec urna iaculis, a fermentum ligula malesuada.
 
 ![Stopping Docker Container Screenshot](placeholder_for_screenshot.png)
-    
+
+[Previous: Verifying the Output](Verifying-the-Output) | [Next: Troubleshooting](Troubleshooting)
