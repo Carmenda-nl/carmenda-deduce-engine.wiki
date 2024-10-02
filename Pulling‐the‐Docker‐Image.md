@@ -11,4 +11,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam erat volutpat. 
 
 ![Pulling Docker Image Screenshot](placeholder_for_screenshot.png)
    
-[Previous: Prerequisites](Prerequisites) | [Next: Running the Docker Container](Running-the-Docker-Container)
+[Previous: Prerequisites](Prerequisites) | [Next: Running the Docker Container](Running‐the‐Docker‐Container)
