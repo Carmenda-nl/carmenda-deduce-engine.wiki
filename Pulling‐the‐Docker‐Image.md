@@ -1,13 +1,23 @@
 
 # 3. Pulling the Docker Image
 
-Steps for pulling the Docker image from a repository:
 
-```
-docker pull <image_name>
-```
+## Option 1: Using Terminal
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam erat volutpat. Nulla interdum orci at lacus varius posuere.
+
+   Open the terminal and run the following command to pull the **Carmenda Pseudonymized Tool** image from Docker Hub:
+
+   ```bash
+   docker pull carmenda/pseudonymizer
+
+## Option 2: Using Docker Desktop
+
+
+   - Open **Docker Desktop**.
+   - Open the terminal inside docker desktop
+   - Run the following command: docker pull carmenda/pseudonymizer
+
+
 
 ![Pulling Docker Image Screenshot](placeholder_for_screenshot.png)
    
