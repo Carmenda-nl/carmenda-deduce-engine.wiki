@@ -7,4 +7,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent euismod, magna
 
 ![Conclusion Screenshot](placeholder_for_screenshot.png)
 
-[Previous: Troubleshooting](Troubleshooting) | [Back to Home](Home)
+[Previous: Uploading the data](Uploading‐the‐data) | [Back to Home](Home)
