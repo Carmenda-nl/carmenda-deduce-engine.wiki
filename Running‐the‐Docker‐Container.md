@@ -13,7 +13,7 @@
 
 
 Replace `path/to/your/file.csv` with the actual path to your file.
-The file will be processed, and the pseudonymized output will be stored in the `/data/output` folder inside the container.
+The file will be processed, and the pseudonymized output will be stored in your specified output folder inside the container.
 
 2. **Access the Output**
 
