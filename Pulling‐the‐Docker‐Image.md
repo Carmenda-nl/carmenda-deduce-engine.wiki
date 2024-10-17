@@ -22,6 +22,6 @@
 ```
 
 
-![Pulling Docker Image Screenshot](/wiki/images/docker_pull.png)
+[[/wiki/images/docker_pull.png | Pulling Docker Image Screenshot]]
    
 [Previous: Prerequisites](Prerequisites) | [Next: Running the Docker Container](Running‐the‐Docker‐Container)
