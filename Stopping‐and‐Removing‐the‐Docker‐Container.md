@@ -29,4 +29,4 @@ By stopping and removing the container, you ensure that no unnecessary resources
 
 
 
-[Previous: Verifying the Output](Verifying‐the‐Output) | [Next: Troubleshooting](Uploading the data)
+[Previous: Verifying the Output](Verifying‐the‐Output) | [Next: Troubleshooting](Uploading-the-data)
