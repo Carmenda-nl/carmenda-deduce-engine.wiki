@@ -20,9 +20,29 @@ Before you can run the **Carmenda Pseudonymized Tool** on your own machine using
 
 ##  **Dataset**:  
 4. **File Format**:  
-   - The input file must be in **CSV format** (e.g., `input.csv`).
+   - The input file must be in **CSV format** and must be named: 'input.csv'.
 
-5. **File Structure**:  
+6. **File Structure and Column Names**:  
+   - The CSV file should have the following structure with the specified column names:
+
+     |-- Cliëntnaam: string (nullable = true)  
+     |-- Tijdstip: string (nullable = true)  
+     |-- Zorgverlener: string (nullable = true)  
+     |-- Rapport: string (nullable = true)
+
+     **Note**: This structure is required **for now** but may change in future versions of the tool. Be sure to stay updated on new releases.
+
+---
+
+## Example CSV Structure:
+
+| Cliëntnaam      | Tijdstip       | Zorgverlener  | Rapport                                  |
+| --------------- | -------------- | ------------- | ---------------------------------------- |
+| Jan de Vries    | 2024-10-17 14:30:29 | Marieke Jansen | De cliënt had een afspraak vandaag.      |
+| Petra van Dijk  | 2024-10-17 15:00:00 | Tom de Groot  | Er werd een huisbezoek afgelegd.         |
+| Henk de Boer    | 2024-10-17 16:15:45 | Anna Vermeulen | Er werd gesproken over medicatieaanpassingen. |
+
+---
    - The CSV file should contain a column with the textual data you wish to pseudonymize.
    - Ensure the column headers are clearly defined, especially for the column that contains the text data.
 
