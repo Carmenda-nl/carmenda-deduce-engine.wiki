@@ -1,31 +1,10 @@
 
 # 4. Running the Docker Container
 
-
-
-
-## Prerequisites for Your Data File
-
-Before running the tool, ensure that your dataset meets the following prerequisites:
-
-
-
-4. **Data Size**:  
-   - Ensure that the dataset is within a manageable size for processing, depending on your machine's resources (e.g., CPU and RAM).
-
----
-
 ## Option 1: Using the Terminal
 
-1. **Pull the Docker Image**
 
-   Open your terminal and run the following command to pull the **Carmenda Pseudonymized Tool** image from Docker Hub:
-
-   ```bash
-   docker pull carmenda/pseudonymizer
-   ```
-
-2. **Run the Docker Container with Your File**
+1. **Run the Docker Container with Your File**
 
    Once the image is pulled, you can run the container, specifying your file as the input. Use the following command:
 
@@ -36,7 +15,7 @@ Before running the tool, ensure that your dataset meets the following prerequisi
    - Replace `path/to/your/file.csv` with the actual path to your file.
    - The file will be processed, and the pseudonymized output will be stored in the `/data/output` folder inside the container.
 
-3. **Access the Output**
+2. **Access the Output**
 
    After the process completes, the pseudonymized file will be available in the `/data/output` folder. You can access this using the mounted volume.
 
@@ -44,17 +23,8 @@ Before running the tool, ensure that your dataset meets the following prerequisi
 
 ## Option 2: Using Docker Desktop
 
-1. **Pull the Docker Image via Terminal**
+1. **Run the Container in Docker Desktop**
 
-   Since Docker Desktop doesn't allow searching for images directly, you need to pull the image via Terminal first:
-
-   ```bash
-   docker pull carmenda/pseudonymizer
-   ```
-
-2. **Run the Container in Docker Desktop**
-
-   - Open **Docker Desktop**.
    - Go to the **Images** tab, where you will see the `carmenda/pseudonymizer` image listed.
    - Click **Run** next to the image.
 
@@ -81,7 +51,6 @@ Before running the tool, ensure that your dataset meets the following prerequisi
    docker run --entrypoint python carmenda/pseudonymizer pyspark_deducer.py --help
    ```
 
-Make sure that your file meets the requirements, and you're ready to pseudonymize your long-term care data!
 
 
 ![Running Docker Container Screenshot](placeholder_for_screenshot.png)
