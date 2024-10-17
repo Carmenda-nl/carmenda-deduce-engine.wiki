@@ -5,7 +5,7 @@ Welcome to the guide on how to use our Docker image for pseudonymizing data. Nav
 - [Introduction](Introduction)
 - [Prerequisites](Prerequisites)
 - [Pulling the Docker Image](Pulling‐the‐Docker‐Image)
-- [Running the Docker Container](Running-the-Docker-Container)
+- [Running the Docker Container](Running‐the‐Docker‐Container)
 - [Configuring the Pseudonymization](Configuring-the-Pseudonymization)
 - [Processing the Data](Processing-the-Data)
 - [Verifying the Output](Verifying-the-Output)
