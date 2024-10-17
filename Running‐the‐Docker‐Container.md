@@ -48,6 +48,5 @@ The file will be processed, and the pseudonymized output will be stored in your 
 
 
 
-![Running Docker Container Screenshot](placeholder_for_screenshot.png)
    
 [Previous: Pulling the Docker Image](Pulling‐the‐Docker‐Image) | [Next: Configuring the Pseudonymization](Configuring‐the‐Pseudonymization)
