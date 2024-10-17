@@ -22,6 +22,5 @@
 ```
 
 
-[[/wiki/images/docker_pull.png | Pulling Docker Image Screenshot]]
-   
+![Docker Pull](https://github.com/Carmenda-nl/Carmenda_pseudonymize/blob/main/wiki/images/docker_pull.png)   
 [Previous: Prerequisites](Prerequisites) | [Next: Running the Docker Container](Running‐the‐Docker‐Container)
