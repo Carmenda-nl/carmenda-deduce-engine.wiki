@@ -1,9 +1,27 @@
 
 # 2. Prerequisites
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ut dignissim nisl. Curabitur non erat in nunc consectetur ornare.
+### Pre-requisites for Running the Carmenda Pseudonymized Tool
 
-![Docker Installation Screenshot](placeholder_for_screenshot.png)
+Before you can run the **Carmenda Pseudonymized Tool** on your own machine using the Docker image from the public Docker Hub repository, you need to ensure the following pre-requisites are met:
+
+1. **Docker Installed**:  
+   Make sure Docker desktop is installed on your machine. Docker is available for all major operating systems (Windows, macOS, Linux). You can download Docker from the [official Docker website](https://www.docker.com/products/docker-desktop).
+
+2. **Sufficient System Resources**:  
+   The tool runs **Apache Spark** in the background for efficient processing, which requires a machine with sufficient resources. Minimum requirements include:
+   - 4 CPU cores
+   - 8 GB of RAM
+   - 20 GB of available disk space (depending on the size of the datasets you plan to process)
+
+3. **Public Access to Docker Hub**:  
+   Since the Docker image is hosted on a public repository, no Docker Hub account or login is necessary. However, you will need an internet connection to pull the image.
+
+4. **Dataset**:  
+   Prepare the Dutch textual datasets that you wish to pseudonymize. These datasets will be uploaded into the container for processing once it is running.
+
+
+By ensuring these pre-requisites are in place, you will be ready to use the **Carmenda Pseudonymized Tool** for securely processing Dutch textual data.
 
 [Previous: Introduction](Introduction) | [Next: Pulling the Docker Image](Pulling‐the‐Docker‐Image)
     
