@@ -9,11 +9,11 @@
    Once the image is pulled, you can run the container, specifying your file as the input. Use the following command:
 
    ```bash
-   docker run -v deducerVol:/data -v ${PWD}/path/to/your/file.csv:/data/input/input.csv carmenda/pseudonymizer
-   ```
+   docker run -v /Users/yourname/Documents/input_data:/data/input -v /Users/yourname/Documents/output_data:/data/output carmenda/pseudonymizer   
 
-   - Replace `path/to/your/file.csv` with the actual path to your file.
-   - The file will be processed, and the pseudonymized output will be stored in the `/data/output` folder inside the container.
+
+Replace `path/to/your/file.csv` with the actual path to your file.
+The file will be processed, and the pseudonymized output will be stored in the `/data/output` folder inside the container.
 
 2. **Access the Output**
 
@@ -26,30 +26,25 @@
 1. **Run the Container in Docker Desktop**
 
    - Go to the **Images** tab, where you will see the `carmenda/pseudonymizer` image listed.
-   - Click **Run** next to the image.
+   - Click **Run**  (Play button) next to the image.
+   - Click **Optional settings**
 
 3. **Set Up Volume for Your Data**
 
    - When configuring the container in Docker Desktop, set up a **Volume** to bind your local data to the container:
-     - Map your local file (e.g., `/path/to/your/file.csv`) to `/data/input/input.csv` inside the container.
+   - Map your local input folder (e.g., `/path/to/your/folder`) to `/data/input` inside the container.
+   - Map your local output folder (e.g., `/path/to/output/folder`) to `/data/output` inside the container.
+
 
 4. **Start the Container**
 
-   - After setting up the volume, click **Run** to start the container. The pseudonymization process will begin, and the output will be stored in `/data/output`.
+   - After setting up the volume, click **Run** to start the container. The pseudonymization process will begin, and the output will be stored in your specified output folder.
 
 5. **Access the Output**
 
    Once the container finishes processing, you can retrieve the pseudonymized data from the mounted volume.
 
 ---
-
-### Additional Notes
-
-- If you encounter any issues or need help, you can always run the following command to view help options for the tool:
-
-   ```bash
-   docker run --entrypoint python carmenda/pseudonymizer pyspark_deducer.py --help
-   ```
 
 
 
