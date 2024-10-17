@@ -35,7 +35,7 @@ The file will be processed, and the pseudonymized output will be stored in your 
    - Map your local input folder (e.g., `/path/to/your/folder`) to `/data/input` inside the container.
    - Map your local output folder (e.g., `/path/to/output/folder`) to `/data/output` inside the container.
 
-
+![How to mount volumes](https://github.com/Carmenda-nl/Carmenda_pseudonymize/blob/main/wiki/images/mount_volumes.png)
 4. **Start the Container**
 
    - After setting up the volume, click **Run** to start the container. The pseudonymization process will begin, and the output will be stored in your specified output folder.
