@@ -3,11 +3,5 @@
 
 Explanation of configuration options and environment variables:
 
-- `ENV_VAR_1`: Lorem ipsum dolor sit.
-- `ENV_VAR_2`: Lorem ipsum dolor sit.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin suscipit neque a arcu gravida, id malesuada arcu accumsan.
-
-![Configuration Screenshot](placeholder_for_screenshot.png)
- 
+Configuration of the Pseudonomization wil be implemented in the Docker image in a future iteration
 [Previous: Running the Docker Container](Running‐the‐Docker‐Container) | [Next: Processing the Data](Processing‐the‐Data)
