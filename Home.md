@@ -20,4 +20,4 @@ Welcome to the guide on how to use our Docker image for pseudonymizing data. Nav
 
 [9. Uploading the data](9.-Uploading‐the‐data)
 
-[Conclusion](Conclusion)
+[10. Conclusion](Conclusion)
