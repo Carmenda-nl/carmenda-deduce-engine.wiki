@@ -2,7 +2,7 @@
 
 Welcome to the guide on how to use our Docker image for pseudonymizing data. Navigate through the following sections:
 
-[1. Introduction](Introduction)
+[1. Introduction](1. Introduction)
 
 [2. Prerequisites](Prerequisites)
 
