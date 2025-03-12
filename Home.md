@@ -17,7 +17,3 @@ Welcome to the guide on how to use our Docker image for pseudonymizing data. Nav
 [7. Verifying the Output](7.-Verifying‐the‐Output)
 
 [8. Stopping and Removing the Docker Container](8.-Stopping‐and‐Removing‐the‐Docker‐Container)
-
-[9. Uploading the data](9.-Uploading‐the‐data)
-
-[10. Conclusion](Conclusion)
