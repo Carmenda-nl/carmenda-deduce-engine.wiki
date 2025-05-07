@@ -1,6 +1,6 @@
-# Using the Docker Image for Pseudonymizing Data
+# Using the Docker Image for Pseudonymizing core
 
-Welcome to the guide on how to use our Docker image for pseudonymizing data. Navigate through the following sections:
+Welcome to the guide on how to use our Docker image for pseudonymizing core. Navigate through the following sections:
 
 [1. Introduction](1.-Introduction)
 
