@@ -1,4 +1,4 @@
-Welcome to the guide on how to use our Docker image for **Carmenda privacy tool**. Navigate through the following sections:
+Welcome to the guide on how to use our Docker image for the **Carmenda privacy tool**. Navigate through the following sections:
 
 [1. Introduction](1.-Introduction)
 
