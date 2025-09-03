@@ -6,7 +6,7 @@ Welcome to the guide on how to use our Docker image for pseudonymizing core. Nav
 
 [2. Prerequisites](2.-Prerequisites)
 
-[3. Pulling the Docker Image](3.-Pulling‐the‐Docker‐Image)
+[3. Building the Docker Image](3.-Building‐the‐Docker‐Image)
 
 [4. Running the Docker Container](4.-Running‐the‐Docker‐Container)
 
