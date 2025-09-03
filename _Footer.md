@@ -1,0 +1,1 @@
+For technical issues, documentation updates, or feature requests, please refer to the [project repository](https://github.com/Carmenda-nl/carmenda_pseudonymize_core) or contact your Carmenda representative.
