@@ -4,7 +4,7 @@ Welcome to the **Wiki** for the **Carmenda privacytool**. Navigate through the f
 
 [2. Prerequisites](2.-Prerequisites)
 
-[3. Building the Docker image](3.-Building‐the‐Docker‐image)
+[3. Building the Docker image](3.-Building-the-Docker-image)
 
 [4. Running the Docker container](4.-Running‐the‐Docker‐container)
 
