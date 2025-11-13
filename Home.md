@@ -12,4 +12,4 @@ Welcome to the **Wiki** for the **Carmenda privacytool**. Navigate through the f
 
 [6. Using the API](6.-Using-the-API)
 
-[7. Verifying the output](8.-Verifying-the-output)
+[7. Verifying the output](7.-Verifying-the-output)
