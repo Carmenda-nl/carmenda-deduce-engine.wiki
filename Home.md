@@ -18,4 +18,4 @@ Welcome to the **Wiki** for the **Carmenda privacytool**. Navigate through the f
 
 [9. CI/CD workflows](9.-Workflows)
 
-[10. Version control](10.-Verison-control)
+[10. Version control](10.-Version-control)
