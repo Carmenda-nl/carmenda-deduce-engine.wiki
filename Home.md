@@ -17,3 +17,5 @@ Welcome to the **Wiki** for the **Carmenda privacytool**. Navigate through the f
 [8. Verifying the output](8.-Verifying-the-output)
 
 [9. CI/CD workflows](9.-Workflows)
+
+[10. Version control](10.-Verison-control)
