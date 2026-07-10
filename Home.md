@@ -1,4 +1,4 @@
-Welcome to the **Wiki** for the **Carmenda privacytool**. Navigate through the following sections:
+Welcome to the **Wiki** for the **Carmenda Deduce engine**. Navigate through the following sections:
 
 [01. Introduction](01.-Introduction)
 
@@ -12,10 +12,8 @@ Welcome to the **Wiki** for the **Carmenda privacytool**. Navigate through the f
 
 [06. Using the API](06.-Using-the-API)
 
-[07. Using the core](07.-Using-the-core)
+[07. Verifying the output](07.-Verifying-the-output)
 
-[08. Verifying the output](08.-Verifying-the-output)
+[08. CI/CD workflows](08.-Workflows)
 
-[09. CI/CD workflows](09.-Workflows)
-
-[10. Version control](10.-Version-control)
+[09. Version control](09.-Version-control)
